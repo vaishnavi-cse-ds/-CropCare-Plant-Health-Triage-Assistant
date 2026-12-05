@@ -6,6 +6,13 @@
 
 ## 🌟 Key Features
 
+## 🌐 Live Demo
+
+**Try CropCare:** [Plant Health Triage Assistant](https://cropcare-plant-health-triage-assistant.streamlit.app/)
+
+**Source Code:** [GitHub Repository](https://github.com/vaishnavi-cse-ds/-CropCare-Plant-Health-Triage-Assistant)
+
+
 1. **Structured Field Context Collection**:
    - Capture crop species (with explicit user confirmation), growth stage, location type, weather context, irrigation practice, affected area, and symptom duration.
    - Select symptom indicators using interactive chips.
